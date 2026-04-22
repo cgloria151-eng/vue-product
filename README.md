@@ -1,5 +1,65 @@
-# Vue 3 + Vite
+Vue Product Showcase
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Aplicación web desarrollada con Vue.js que muestra un catálogo de productos consumiendo una API externa.
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+---
+
+Descripción
+
+Este proyecto permite visualizar productos en formato de catálogo, incluyendo un buscador dinámico y conversión de precios a pesos chilenos (CLP).
+
+---
+
+Objetivo
+
+Desarrollar una aplicación SPA utilizando Vue, aplicando componentes reutilizables, consumo de API y reactividad.
+
+---
+
+Tecnologías utilizadas
+
+- Vue.js
+- JavaScript
+- Vite
+- CSS
+- Git y GitHub
+
+---
+
+Componentes
+
+- **ProductCard** → Muestra cada producto  
+- **ProductList** → Lista y filtra productos  
+- **App** → Componente principal  
+
+---
+
+ API utilizada
+
+https://fakestoreapi.com/products
+
+---
+
+ Funcionalidades
+
+✔ Listado de productos  
+✔ Buscador en tiempo real  
+✔ Conversión de precios a CLP  
+✔ Diseño tipo catálogo  
+✔ Componentes reutilizables  
+
+---
+
+Cómo ejecutar el proyecto
+
+```bash
+npm install
+npm run dev
+
+Navegador:
+http://localhost:5173
+
+Repositorio
+https://github.com/cgloria151-eng/vue-product
+
+Carmen Gloria Céspedes
